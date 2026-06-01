@@ -665,3 +665,509 @@ El IVA del 13% es uno de los impuestos indirectos más competitivos de la regió
 - Enlaces: No aplica.
 
 ---
+
+### PREGUNTA: ¿Existen impuestos sobre el suelo o vivienda en El Salvador?
+**ID:** p125
+**Categoría:** Tributario
+**Respuesta:**
+El Salvador **no posee impuestos recurrentes sobre el suelo o la propiedad inmueble** (property tax o similar). Sin embargo, existe un impuesto específico por transferencia de bienes raíces que los inversionistas deben considerar:
+
+**Impuesto a la Transferencia de Bienes Raíces (ITBR):**
+- **Tasa:** 3% sobre el valor de la transferencia.
+- **Aplicación:** Solo aplica cuando la transferencia supera **USD $28,571.43** de valor.
+- **Momento de pago:** Al momento de la transferencia de propiedad.
+
+**Implicaciones para inversionistas:**
+- Esta estructura fiscal es favorable para propietarios, ya que no hay contribuciones mensuales o anuales sobre bienes raíces poseídos.
+- El impuesto se aplica una sola vez en la transacción.
+- Las Zonas Francas cuentan con exención del ITBR para la adquisición de inmuebles destinados a la actividad.
+
+**Notas:**
+- Inversiones inmobiliarias en sectores como real estate de lujo y turismo pueden beneficiarse de leyes de incentivos específicas que ofrecen exenciones adicionales en algunos casos.
+
+**Referencias:**
+- Fuente: invest-el-salvador-property-purchase-guide-es.pdf; Código Tributario de El Salvador.
+- Enlaces: No aplica.
+
+---
+
+### PREGUNTA: ¿Cuáles son las normas de vertido de residuos? ¿Dónde puedo encontrar información sobre la disposición de residuos?
+**ID:** P152
+**Categoría:** Ambiental
+**Respuesta:**
+El Salvador cuenta con **regulaciones técnicas específicas** para la gestión y disposición de residuos, establecidas bajo la supervisión de entidades ambientales competentes.
+
+**Norma Técnica de Residuos:**
+Las normas de vertido y disposición de residuos están reguladas por el **Ministerio de Ambiente y Recursos Naturales (MARN)** a través de normas técnicas detalladas que cubren:
+- Clasificación de residuos (ordinarios, peligrosos, especiales).
+- Procedimientos de recolección y transportación.
+- Sitios de disposición autorizada (rellenos sanitarios).
+- Requisitos para operadores de residuos.
+
+**Información técnica:**
+La norma técnica completa está disponible en:
+- [https://www.transparencia.gob.sv/institutions/anda/documents/115912/download](https://www.transparencia.gob.sv/institutions/anda/documents/115912/download)
+
+**Consideraciones para inversionistas:**
+- Toda empresa debe cumplir con normas de disposición de residuos.
+- Empresas manufactureras y agroindustriales deben contar con planes de manejo de residuos aprobados.
+- El incumplimiento genera sanciones administrativas y civiles.
+
+**Referencias:**
+- Fuente: Ministerio de Ambiente y Recursos Naturales (MARN); invest-el-salvador-country-overview-es-2026-05.pdf.
+- Enlaces: [https://www.transparencia.gob.sv/institutions/anda/documents/115912/download]
+
+---
+
+### PREGUNTA: ¿Cuáles son las normas de emisión de contaminantes atmosféricos? ¿Dónde puedo encontrar información en este respecto?
+**ID:** P153
+**Categoría:** Ambiental
+**Respuesta:**
+El Salvador cuenta con normas técnicas establecidas para controlar las **emisiones de contaminantes atmosféricos** a nivel nacional, reguladas por el Ministerio de Ambiente.
+
+**Norma de Calidad de Aire (Inmisiones):**
+Las normas establecen estándares para los niveles máximos permisibles de contaminantes en el aire ambiente, incluyendo:
+- Dióxido de azufre (SO₂).
+- Monóxido de carbono (CO).
+- Dióxido de nitrógeno (NO₂).
+- Material particulado (PM₁₀ y PM₂.₅).
+- Ozono (O₃).
+
+**Documentación técnica:**
+La Norma de Calidad de Aire (Inmisiones) está disponible en:
+- [http://rcc.marn.gob.sv/bitstream/handle/123456789/282/Norma_Calidad_Aire-Inmisiones.pdf?sequence=1&isAllowed=y](http://rcc.marn.gob.sv/bitstream/handle/123456789/282/Norma_Calidad_Aire-Inmisiones.pdf?sequence=1&isAllowed=y)
+
+**Requisitos para empresas:**
+- Empresas industriales deben obtener licencia ambiental que incluye evaluaciones de impacto atmosférico.
+- Obligación de implementar medidas de control de emisiones.
+- Reportes periódicos de monitoreo de aire.
+
+**Implicaciones:**
+El cumplimiento de estas normas es obligatorio para operar legalmente. El MARN realiza inspecciones y puede sancionar a empresas incumplidoras.
+
+**Referencias:**
+- Fuente: Ministerio de Ambiente y Recursos Naturales (MARN).
+- Enlaces: [http://rcc.marn.gob.sv/bitstream/handle/123456789/282/Norma_Calidad_Aire-Inmisiones.pdf]
+
+---
+
+### PREGUNTA: ¿Dónde se puede encontrar información sobre los estándares de control de residuos?
+**ID:** P154
+**Categoría:** Ambiental
+**Respuesta:**
+El Salvador ha desarrollado un marco legal integral para la gestión de residuos, concentrado en la **Ley de Gestión Integral de Residuos y Fomento al Reciclaje**, que busca maximizar el aprovechamiento de residuos y optimizar su disposición final.
+
+**Ley de Gestión Integral de Residuos y Fomento al Reciclaje (Decreto 527):**
+Esta ley establece los principios, obligaciones y procedimientos para:
+- Minimización de residuos en la fuente.
+- Separación y clasificación de residuos reutilizables y reciclables.
+- Tratamiento y disposición segura de residuos.
+- Responsabilidad extendida del productor.
+
+**Recursos de información oficial:**
+1. **Portal de Legislación Ambiental:**
+   - [https://futuroverde.ambiente.gob.sv/legislacion/](https://futuroverde.ambiente.gob.sv/legislacion/)
+
+2. **Biblioteca Ambiental - Decreto 527:**
+   - [https://bibliotecaambiental.ambiente.gob.sv/documentos/decreto-no-527-ley-de-gestion-integral-de-residuos-y-fomento-al-reciclaje/](https://bibliotecaambiental.ambiente.gob.sv/documentos/decreto-no-527-ley-de-gestion-integral-de-residuos-y-fomento-al-reciclaje/)
+
+**Obligaciones empresariales:**
+- Empresas generadoras de residuos peligrosos deben mantener registros de generación y disposición.
+- Planes de manejo de residuos deben ser presentados al MARN para aprobación.
+- Contratación de empresas autorizadas para transporte y disposición.
+
+**Oportunidades:**
+La ley fomenta proyectos de reciclaje, energías alternativas a partir de residuos y reutilización, representando oportunidades de inversión en el sector ambiental.
+
+**Referencias:**
+- Fuente: Ministerio de Ambiente y Recursos Naturales (MARN); Ley de Gestión Integral de Residuos y Fomento al Reciclaje (Decreto 527).
+- Enlaces: [https://futuroverde.ambiente.gob.sv/legislacion/]; [https://bibliotecaambiental.ambiente.gob.sv/documentos/decreto-no-527-ley-de-gestion-integral-de-residuos-y-fomento-al-reciclaje/]
+
+---
+
+### PREGUNTA: ¿Qué distancia hay desde las zonas francas hasta los puertos del país?
+**ID:** P163AB
+**Categoría:** Infraestructura
+**Respuesta:**
+El **Puerto de Acajutla** es el principal puerto comercial de El Salvador para importación y exportación de mercancías. Su conectividad con las zonas industriales es estratégica para la operación logística:
+
+**Distancias desde Puerto de Acajutla:**
+
+**1. Zonas Industriales de La Libertad (región occidental):**
+- **Distancia:** Aproximadamente **64 km** (1 hora de viaje).
+- **Zonas Francas cercanas:** 
+  - American Industrial Park.
+  - Zona Franca ExportSalva.
+  - Zona Franca Sam Li.
+
+**2. Zonas Industriales del Área Metropolitana de San Salvador (AMSS) (región central):**
+- **Distancia:** Aproximadamente **75-95 km** (1 hora 30 minutos de viaje).
+- **Zonas Francas principales:**
+  - Zona Franca Santa Tecla.
+  - Zona Franca San Marcos.
+  - Zona Franca San Bartolo.
+- **Sectores empresariales ubicados:** Textiles y confección, serigrafía, logística, plásticos, químicos, y otras manufactura.
+
+**3. Otros puertos secundarios:**
+- **Puerto de La Unión (oriental):** En desarrollo como hub logístico regional, representando futuro alternativa para operaciones en la zona oriental.
+
+**Implicaciones logísticas:**
+- Distancias cortas reducen costos de transporte y facilitan operaciones just-in-time.
+- Infraestructura vial moderna mejora tiempos de tránsito.
+- Proximidad a puerto favorece sectores de exportación intensiva en logística (textiles, alimentos, manufactura).
+
+**Referencias:**
+- Fuente: invest-el-salvador-free-zones-law-es.pdf; invest-el-salvador-country-overview-es-2026-05.pdf.
+- Enlaces: No aplica.
+
+---
+
+### PREGUNTA: ¿Qué debo hacer para establecer mi empresa en una Zona Franca?
+**ID:** P162AD
+**Categoría:** Sectorial
+**Respuesta:**
+Establecer una empresa en una Zona Franca en El Salvador es un proceso estructurado que ofrece beneficios fiscales y aduaneros significativos. Los pasos principales son:
+
+**Paso 1: Constitución empresarial**
+- Constituir la empresa en el Registro de Comercio (CNR) bajo la figura de **Sociedad Anónima de Capital Variable (S.A. de C.V.)** o **Sociedad por Acciones Simplificadas (SAS)**.
+- Obtener el **Número de Identificación Tributaria (NIT)** ante el Ministerio de Hacienda.
+- Obtener el **Número de Registro de Contribuyente (NRC)** para IVA.
+
+**Paso 2: Solicitud de calificación como beneficiario**
+- Presentar solicitud ante la **Dirección General de Impuestos Internos (DGII)** para obtener calificación como beneficiario de la Ley de Zonas Francas.
+- Adjuntar documentación requerida (estatutos, NIT, constancia de domicilio, etc.).
+- El **Ministerio de Economía** evalúa la solicitud y emite la resolución de aprobación.
+- Plazo típico de resolución: **aproximadamente 15 días hábiles**.
+
+**Paso 3: Inscripción en la zona franca**
+- Seleccionar la zona franca donde operará (19 zonas activas en el país).
+- Negociar términos de arrendamiento o compra con el administrador de la zona franca.
+- Inscribirse como usuario en los registros de la zona franca.
+
+**Paso 4: Cumplimiento de obligaciones tributarias y legales**
+- Obtener permisos operacionales según la actividad.
+- Mantener contabilidad separada conforme a regulaciones.
+- Reportes mensuales y anuales ante autoridades tributarias.
+
+**Beneficios principales:**
+- Exención total de **Impuesto sobre la Renta (ISR) por 15-20 años**.
+- Exención de **aranceles e IVA en importación de maquinaria e insumos**.
+- Exención de **impuestos municipales**.
+- Flexibilidad en operaciones aduanales y comerciales.
+
+**Apoyo especializado:**
+**Invest in El Salvador** proporciona acompañamiento técnico y asesoría facilitada en cada etapa del proceso.
+- Contacto: [info@investinelsalvador.gob.sv](mailto:info@investinelsalvador.gob.sv)
+
+**Información detallada:**
+[https://elsalvador.eregulations.org/procedure/804/578?l=es](https://elsalvador.eregulations.org/procedure/804/578?l=es)
+
+**Referencias:**
+- Fuente: Ley de Zonas Francas Industriales y de Comercialización; invest-el-salvador-free-zones-law-es.pdf.
+- Enlaces: [https://elsalvador.eregulations.org/procedure/804/578?l=es]
+
+---
+
+### PREGUNTA: ¿Cuánto cuesta el alquiler por m² en una zona franca?
+**ID:** P164AB
+**Categoría:** Sectorial
+**Respuesta:**
+El Salvador ofrece a los inversionistas **suelo industrial competitivo** en zonas francas y parques industriales, con tarifas accesibles que facilitan operaciones de manufactura y exportación.
+
+**Costos de alquiler industrial en Zonas Francas:**
+
+**Rango de precios mensual por m²:**
+- **Mínimo:** USD $2.25 por m²/mes.
+- **Máximo:** USD $4.80 por m²/mes.
+
+**Ejemplo de costo para espacio de 1,000 m²:**
+- Costo mensual: USD $2,250 - $4,800.
+- Costo anual: USD $27,000 - $57,600.
+
+**Factores que afectan el precio:**
+1. **Ubicación dentro de la zona franca:** Espacios de mejor acceso logístico son más costosos.
+2. **Tamaño del espacio:** Negociación favorable para arrendamientos mayores (economies of scale).
+3. **Servicios incluidos:** Acceso a servicios básicos (agua, electricidad, seguridad), espacios comunes, infraestructura de IT.
+4. **Condiciones del inmueble:** Naves nuevas vs. existentes; nivel de acabado y equipamiento.
+
+**Notas importantes:**
+- Los precios son **negociables** y pueden variar según las condiciones específicas de cada proyecto.
+- Diferentes zonas francas tienen tarifas variables según su ubicación geográfica y servicios.
+- Algunos administradores ofrecen períodos de gracia o descuentos por compromisos de inversión a largo plazo.
+
+**Ventajas competitivas:**
+El costo de suelo industrial en El Salvador es competitivo en relación con otros países de la región, especialmente cuando se combinan con beneficios fiscales de exención de ISR por 15-20 años.
+
+**Fuentes de información:**
+Contactar directamente a los administradores de las 19 zonas francas activas para cotizaciones y negociación.
+
+**Referencias:**
+- Fuente: Administradores de Zonas Francas; invest-el-salvador-free-zones-law-es.pdf.
+- Enlaces: No aplica.
+
+---
+
+### PREGUNTA: ¿Cuáles son los asuetos remunerados por ley en el país?
+**ID:** P143AB
+**Categoría:** Laboral
+**Respuesta:**
+El Salvador cuenta con un **calendario oficial de días feriados** establecido en el Código de Trabajo, durante los cuales los empleados tienen derecho a recibir **salario íntegro sin trabajar**.
+
+**Días feriados nacionales (con goce de salario):**
+1. **1 de enero** - Año Nuevo.
+2. **Jueves, viernes y sábado de Semana Santa** - Período pascual (3 días).
+3. **1 de mayo** - Día del Trabajo (Día Internacional del Trabajo).
+4. **10 de mayo** - Día de la Madre.
+5. **17 de junio** - Día del Padre.
+6. **6 de agosto** - Fiestas de San Salvador (festividad patronal nacional).
+7. **15 de septiembre** - Día de la Independencia Nacional de Centroamérica.
+8. **2 de noviembre** - Día de los Difuntos (Día de Muertos).
+9. **25 de diciembre** - Navidad.
+
+**Total de asuetos feriados nacionales: 9-11 días** (dependiendo del calendario lunar para Semana Santa).
+
+**Días feriados especiales (por localidad):**
+- **San Salvador:** Adicionalmente son feriados el **3 y 5 de agosto** (festividades locales adicionales).
+- **Resto del país:** Se reconocen como feriados **el día principal de las fiestas patronales de cada municipio** (varía por localidad).
+
+**Implicaciones para empleadores:**
+- La empresa debe permitir que los trabajadores descansen en días feriados.
+- Se paga salario íntegro aunque no se labore.
+- En caso de necesitar labores durante día feriado, se debe pagar **doble salario** o compensar con día de descanso adicional (según acuerdo).
+
+**Planificación operativa:**
+Los empleadores pueden planificar rotaciones de personal para mantener operaciones continuas en sectores esenciales, pero deben garantizar compensación adecuada.
+
+**Referencias:**
+- Fuente: Código de Trabajo de El Salvador; invest-el-salvador-hiring-guide-es.pdf.
+- Enlaces: No aplica.
+
+---
+
+### PREGUNTA: ¿Cómo opera la seguridad social en El Salvador?
+**ID:** P142AD
+**Categoría:** Laboral
+**Respuesta:**
+El Salvador cuenta con un **sistema de seguridad social integral** que brinda protección a los trabajadores en etapas clave de su vida laboral, operando a través del Instituto Salvadoreño del Seguro Social (ISSS).
+
+**Áreas de cobertura:**
+
+**1. Enfermedad y Maternidad:**
+- **Incapacidad por enfermedad:**
+  - Los primeros **3 días** de incapacidad son cubiertos por el **empleador** (100% del salario).
+  - A partir del **4º día**, la **seguridad social asume el 75%** del salario.
+  - Máximo de cobertura según normativa.
+- **Licencia por maternidad:**
+  - Duración: **16 semanas** (112 días) de licencia remunerada.
+  - Cobertura: Hasta el **100% del salario**, con límite máximo de **USD $1,000** por parte de la seguridad social.
+  - Beneficiarias: Mujeres afiliadas al ISSS.
+
+**2. Incapacidad y Discapacidad:**
+- **Primer año:** El ISSS cubre un porcentaje del salario durante incapacidad temporal.
+- **Incapacidad prolongada:** Si la condición se prolonga más allá del primer año, el sistema previsional (AFP) complementa la prestación según el grado de discapacidad.
+- Protección integral para trabajadores con limitaciones permanentes.
+
+**3. Vejez y Jubilación:**
+- **Requisitos para pensión:**
+  - **30 años de cotización** a la seguridad social.
+  - **Edad de retiro:**
+    - **Hombres:** 60 años.
+    - **Mujeres:** 55 años.
+- **Cálculo de pensión:** Basado en el promedio de salarios y años de cotización.
+- **Alternativa:** Sistema de capitalización individual (AFP) permite acumular recursos para jubilación.
+
+**Contribuciones obligatorias:**
+- **Tasa ISSS:** 8.5% del salario base (máximo USD $1,000).
+- **Financiamiento:** Compartido entre empleador y trabajador según normativa.
+
+**Implicaciones para inversionistas:**
+- Obligación de afiliar a todos los empleados.
+- Cotizaciones mensuales obligatorias.
+- Cumplimiento es requisito legal para operar.
+- Sistema proporciona seguridad a los trabajadores, reduciendo rotación laboral.
+
+**Referencias:**
+- Fuente: Instituto Salvadoreño del Seguro Social (ISSS); invest-el-salvador-hiring-guide-es.pdf.
+- Enlaces: No aplica.
+
+---
+
+### PREGUNTA: ¿Cuáles son las prestaciones laborales obligatorias según la legislación?
+**ID:** P144AJ
+**Categoría:** Laboral
+**Respuesta:**
+En El Salvador, los empleadores están obligados a otorgar una serie de prestaciones y beneficios a sus trabajadores, establecidas por el Código de Trabajo. Estas representan costos adicionales significativos que deben ser considerados en la planificación de recursos humanos.
+
+**Prestaciones laborales obligatorias y su impacto de costo:**
+
+| Prestación Laboral | Descripción | Costo Mensual |
+|:---|:---|:---:|
+| **Vacaciones Anuales Remuneradas** | Se pagan una vez al año. Corresponden al 30% del salario de 15 días (4.5 días hábiles por mes). Se acumulan anualmente. | 1.25% |
+| **Seguridad Social (ISSS)** | El empleador aporta el 8.5% del salario base (máximo USD $1,000 como base de cálculo). Proporciona cobertura de enfermedad, maternidad, vejez e invalidez. | 7.50%* |
+| **Fondo para Formación (INSAFORP)** | Aplica solo a empresas con **10 o más empleados**. El empleador aporta 1% del salario base para capacitación y desarrollo de trabajadores. | 1.00% |
+| **Aguinaldo (Bonificación Anual)** | Se paga en **diciembre**. Monto basado en años de servicio: • 1-3 años: 15 días de salario • 3-10 años: 19 días de salario • 10+ años: 21 días de salario | 4.17% |
+| **Fondo de Retiro (AFP)** | El empleador contribuye 8.75% del salario base a una Administradora de Fondos de Pensiones. Complementa la pensión del trabajador al retiro. | 8.75% |
+| **Quincena 25 (Beneficio Especial)** | Pago adicional anual del 50% del salario mensual, entregado entre el 15-25 de enero. Libre de impuestos. **Sector público:** obligatorio desde 2026. **Sector privado:** obligatorio desde 2027 para salarios hasta USD $1,500. | 4.17% |
+| **TOTAL DE PRESTACIONES REGULARES** | Suma de todos los beneficios ordinarios. | **26.84%** |
+
+**Indemnizaciones (Aplicar solo una, según el caso):**
+
+| Concepto | Descripción | Costo (Estimado) |
+|:---|:---|:---:|
+| **Compensación por Renuncia Voluntaria** | Aplica cuando el empleado renuncia voluntariamente después de **mínimo 2 años de servicio**. Se pagan **15 días de salario por cada año de servicio**. Limitación: Ningún salario base superior a **2 veces el salario mínimo vigente**. Trabajadores especializados/directivos: Aviso previo 30 días. Otros empleados: Aviso 15 días. | 4.17% |
+| **Compensación por Despido Injustificado** | Aplica en casos de despido sin justa causa. Se pagan **30 días por cada año de servicio**, más prorratas. Limitación: Ningún salario superior a **4 veces el salario mínimo vigente** (Art. 58 Código de Trabajo). | 8.33% |
+
+**Costo total máximo de prestaciones + indemnización por despido injustificado: hasta 35.17%**
+
+**Resumen de costos para empleador:**
+- **Escenario base (sin indemnización):** 26.84% adicional al salario mensual.
+- **Escenario con indemnización (despido injustificado):** Hasta 35.17% anual.
+
+**Ejemplo práctico:**
+Para un empleado con salario mensual de USD $1,000:
+- Salario base: USD $1,000.
+- Prestaciones mensuales (26.84%): USD $268.40.
+- **Costo total mensual al empleador: USD $1,268.40**.
+- **Costo anual: USD $15,220.80** (sin incluir indemnización).
+
+**Consideraciones para inversionistas:**
+- Estas prestaciones son **mandatorias** y no pueden ser eliminadas por acuerdo individual.
+- Planificación de presupuesto de recursos humanos debe incluir estos porcentajes.
+- Zonas francas generalmente ofrecen incentivos que pueden compensar parcialmente estos costos.
+- Cumplimiento es fiscalizado por el Ministerio de Trabajo.
+
+**Referencias:**
+- Fuente: Código de Trabajo de El Salvador (Artículos 162-234); invest-el-salvador-hiring-guide-es.pdf.
+- Enlaces: No aplica.
+
+---
+
+### PREGUNTA: ¿Cuál es el salario mínimo en El Salvador?
+**ID:** P143
+**Categoría:** Laboral
+**Respuesta:**
+En El Salvador, los salarios se determinan **libremente entre empleador y trabajador**, pero **no pueden ser inferiores al salario mínimo** establecido por el Consejo Nacional de Salarios. Este salario se revisa como mínimo cada **3 años**.
+
+**Salarios mínimos actuales por sector (en USD):**
+
+| Período | Agroindustria | Industria | Comercio y Servicios | Textil y Confección |
+|:---|:---:|:---:|:---:|:---:|
+| **Salario por hora** | $1.20 | $1.70 | $1.70 | $1.68 |
+| **Salario por día** | $9.63 | $13.63 | $13.63 | $13.41 |
+| **Salario mensual (30 días)** | $288.88 | $408.80 | $408.80 | $402.32 |
+
+**Notas importantes:**
+
+1. **Cálculo de salario:**
+   - El salario mensual se calcula sobre la base de **30 días laborales**.
+   - Semana laboral: Típicamente 40-44 horas.
+   - Los salarios pueden negociarse **por encima** del mínimo según acuerdo entre partes.
+
+2. **Sectores especificados:**
+   - **Agroindustria:** Incluye actividades agrícolas, ganadería, silvicultura.
+   - **Industria:** Manufactura, construcción, industrias transformadoras.
+   - **Comercio y Servicios:** Retail, hotelería, servicios administrativos, BPO, IT.
+   - **Textil y Confección:** Sector específico con salario mínimo diferenciado.
+
+3. **Revisión de salarios:**
+   - El Consejo Nacional de Salarios **revisa al menos cada 3 años** los montos mínimos.
+   - Ajustes se basan en inflación, productividad y condiciones económicas.
+
+4. **Aplicación práctica:**
+   - Un empleado en Comercio/Servicios ganando el mínimo: USD $408.80/mes.
+   - Costo total al empleador (incluyendo prestaciones 26.84%): USD $518.45/mes.
+
+5. **Complementariedad con prestaciones:**
+   - Adicionalmente al salario, el empleador debe otorgar prestaciones obligatorias (vacaciones, ISSS, AFP, aguinaldo, etc.) que representan un 26.84% adicional.
+
+**Implicaciones para cálculo de costo laboral:**
+- El salario mínimo es una base legal, pero el costo real al empleador es significativamente mayor.
+- Para planificación presupuestaria, usar **factor de 1.27** (salario base × 1.27) para obtener costo total aproximado.
+
+**Referencias:**
+- Fuente: Consejo Nacional de Salarios (El Salvador); invest-el-salvador-hiring-guide-es.pdf.
+- Enlaces: No aplica.
+
+---
+
+### PREGUNTA: ¿Cuál es el precio del agua en El Salvador?
+**ID:** P151AD
+**Categoría:** Infraestructura
+**Respuesta:**
+La **Administración Nacional de Acueductos y Alcantarillados (ANDA)** es la entidad gubernamental responsable de suministrar agua potable y gestionar aguas residuales en El Salvador. Los precios varían significativamente según el volumen de consumo.
+
+**Tarifas para usuarios comerciales, industriales e institucionales:**
+
+**Estructura de tarificación:**
+**Fórmula de cálculo:** Factura Mensual = (m³ consumidos × Tarifa de Acueducto) + Tarifa Mensual de Alcantarillado
+
+**Tabla de tarifas (en USD):**
+
+| Rango de Consumo (m³/mes) | Tarifa de Acueducto (USD/m³) | Tarifa de Alcantarillado (USD/mes) |
+|:---|:---:|:---:|
+| 0 a 5 m³ | $3.76* (tarifa mínima fija) | $0.10 |
+| Mayor de 5 a 20 | $0.41 | $0.10 |
+| Mayor de 20 a 30 | $0.722 | $2.00 |
+| Mayor de 30 a 50 | $0.972 | $2.80 |
+| Mayor de 50 a 60 | $1.222 | $3.00 |
+| Mayor de 60 a 90 | $1.522 | $3.30 |
+| Mayor de 90 a 100 | $1.722 | $3.60 |
+| Mayor de 100 a 500 | $1.822 | $4.00 |
+| Mayor de 500 | $1.822 | $5.00 |
+
+**Ejemplos de costos mensuales:**
+
+1. **Pequeño comercio (20 m³/mes):**
+   - Acueducto: (20 × $0.41) = $8.20.
+   - Alcantarillado: $0.10.
+   - **Total: $8.30/mes**.
+
+2. **Mediana empresa (100 m³/mes):**
+   - Acueducto: ($3.76 × 5) + (15 × $0.41) + (10 × $0.722) + (20 × $0.972) + (10 × $1.222) + (30 × $1.522) = $108.50.
+   - Alcantarillado: $3.60.
+   - **Total: $112.10/mes**.
+
+3. **Industria manufacturera (300 m³/mes):**
+   - Acueducto: ($3.76 × 5) + (15 × $0.41) + (10 × $0.722) + (20 × $0.972) + (10 × $1.222) + (30 × $1.522) + (100 × $1.822) + (100 × $1.822) = $518.50.
+   - Alcantarillado: $4.00.
+   - **Total: $522.50/mes**.
+
+**Costos de conexión para nuevos servicios:**
+
+| Concepto | Costo (USD) | Incluye |
+|:---|:---:|:---|
+| **Tarifa de conexión a acueducto** | $70 + IVA 13% | Instalación de tubería |
+| **Tarifa de conexión a alcantarillado** | $70 + IVA 13% | Instalación de tubería |
+| **Medidor** | Incluido en tarifa | Equipamiento estándar |
+| **Gastos administrativos** | $12 + IVA 13% | Trámite y gestión |
+| **Costo total de conexión** | ~$184 USD | Ambas redes + IVA |
+
+*Nota: IVA del 13% aplica sobre tasas de conexión y gastos administrativos.*
+
+**Consideraciones para inversionistas:**
+
+1. **Sector industrial:** 
+   - Consumo típico: 100-500+ m³/mes.
+   - Costo promedio: USD $0.50-$2.00/m³ según consumo.
+   - Es un gasto operativo menor en comparación con otros países de la región.
+
+2. **Sectores intensivos en agua:**
+   - Alimentación y bebidas, químicos, textiles: Deben presupuestar correctamente.
+   - ANDA proporciona descuentos en casos de empresas muy grandes (negociación directa).
+
+3. **Calidad del agua:**
+   - ANDA mantiene estándares de potabilidad.
+   - Empresas especializadas pueden requerir tratamiento adicional según actividad.
+
+4. **Pagos y facturación:**
+   - Facturación mensual.
+   - Disponibilidad de pagos en línea y automáticos.
+
+**Contacto y más información:**
+- Sitio web ANDA: [https://www.anda.gob.sv](https://www.anda.gob.sv)
+
+**Referencias:**
+- Fuente: ANDA (Administración Nacional de Acueductos y Alcantarillados); invest-el-salvador-country-overview-es-2026-05.pdf.
+- Enlaces: [https://www.anda.gob.sv]
+
+---
