@@ -1,0 +1,74 @@
+Project: "Invest in El Salvador RAG"
+TotalDocs: 51
+
+# Categories Summary
+Summary.ByCategory:
+  Ley: 24
+  Guía: 8
+  One-Pager: 8
+  Sectorial: 9
+  Overview: 2
+
+# Language Summary
+Summary.ByLanguage:
+  en: 26
+  es: 25
+
+# Priority Summary
+Summary.Priority: 32
+Summary.NonPriority: 19
+
+# Document List
+# Fields: id, pdf, md, toon, cat, lang, status, is_priority
+Documents[51]{id, pdf, md, toon, cat, lang, status, priority}:
+  bitcoin-law-en, invest_pdfs/invest-el-salvador-bitcoin-law-en.pdf, invest_mds/invest-el-salvador-bitcoin-law-en.md, invest_toons/invest-el-salvador-bitcoin-law-en.toon, Ley, en, pending, true
+  bitcoin-law-es, invest_pdfs/invest-el-salvador-bitcoin-law-es.pdf, invest_mds/invest-el-salvador-bitcoin-law-es.md, invest_toons/invest-el-salvador-bitcoin-law-es.toon, Ley, es, processed, true
+  company-setup-guide-en, invest_pdfs/invest-el-salvador-company-setup-guide-en-2026.pdf, invest_mds/invest-el-salvador-company-setup-guide-en-2026.md, invest_toons/invest-el-salvador-company-setup-guide-en-2026.toon, Guía, en, pending, true
+  company-setup-guide-es, invest_pdfs/invest-el-salvador-company-setup-guide-es-2026.pdf, invest_mds/invest-el-salvador-company-setup-guide-es-2026.md, invest_toons/invest-el-salvador-company-setup-guide-es-2026.toon, Guía, es, pending, true
+  digital-assets-issuance-law-en, invest_pdfs/invest-el-salvador-digital-assets-issuance-law-en.pdf, invest_mds/invest-el-salvador-digital-assets-issuance-law-en.md, invest_toons/invest-el-salvador-digital-assets-issuance-law-en.toon, Ley, en, pending, true
+  digital-assets-issuance-law-es, invest_pdfs/invest-el-salvador-digital-assets-issuance-law-es.pdf, invest_mds/invest-el-salvador-digital-assets-issuance-law-es.md, invest_toons/invest-el-salvador-digital-assets-issuance-law-es.toon, Ley, es, pending, true
+  electric-hybrid-transport-incentives-law-en, invest_pdfs/invest-el-salvador-electric-hybrid-transport-incentives-law-en.pdf, invest_mds/invest-el-salvador-electric-hybrid-transport-incentives-law-en.md, invest_toons/invest-el-salvador-electric-hybrid-transport-incentives-law-en.toon, Ley, en, pending, true
+  electric-hybrid-transport-incentives-law-es, invest_pdfs/invest-el-salvador-electric-hybrid-transport-incentives-law-es.pdf, invest_mds/invest-el-salvador-electric-hybrid-transport-incentives-law-es.md, invest_toons/invest-el-salvador-electric-hybrid-transport-incentives-law-es.toon, Ley, es, pending, true
+  free-zones-law-en, invest_pdfs/invest-el-salvador-free-zones-law-en.pdf, invest_mds/invest-el-salvador-free-zones-law-en.md, invest_toons/invest-el-salvador-free-zones-law-en.toon, Ley, en, pending, true
+  free-zones-law-es, invest_pdfs/invest-el-salvador-free-zones-law-es.pdf, invest_mds/invest-el-salvador-free-zones-law-es.md, invest_toons/invest-el-salvador-free-zones-law-es.toon, Ley, es, processed, true
+  high-rise-real-estate-incentives-en, invest_pdfs/invest-el-salvador-high-rise-real-estate-incentives-en.pdf, invest_mds/invest-el-salvador-high-rise-real-estate-incentives-en.md, invest_toons/invest-el-salvador-high-rise-real-estate-incentives-en.toon, Ley, en, pending, true
+  high-rise-real-estate-incentives-es, invest_pdfs/invest-el-salvador-high-rise-real-estate-incentives-es.pdf, invest_mds/invest-el-salvador-high-rise-real-estate-incentives-es.md, invest_toons/invest-el-salvador-high-rise-real-estate-incentives-es.toon, Ley, es, pending, true
+  historic-center-planning-authority-law-en, invest_pdfs/invest-el-salvador-historic-center-planning-authority-law-en.pdf, invest_mds/invest-el-salvador-historic-center-planning-authority-law-en.md, invest_toons/invest-el-salvador-historic-center-planning-authority-law-en.toon, Ley, en, pending, true
+  historic-center-planning-authority-law-es, invest_pdfs/invest-el-salvador-historic-center-planning-authority-law-es.pdf, invest_mds/invest-el-salvador-historic-center-planning-authority-law-es.md, invest_toons/invest-el-salvador-historic-center-planning-authority-law-es.toon, Ley, es, pending, true
+  hydrocarbons-exploration-law-en, invest_pdfs/invest-el-salvador-hydrocarbons-exploration-law-en.pdf, invest_mds/invest-el-salvador-hydrocarbons-exploration-law-en.md, invest_toons/invest-el-salvador-hydrocarbons-exploration-law-en.toon, Ley, en, pending, true
+  hydrocarbons-exploration-law-es, invest_pdfs/invest-el-salvador-hydrocarbons-exploration-law-es.pdf, invest_mds/invest-el-salvador-hydrocarbons-exploration-law-es.md, invest_toons/invest-el-salvador-hydrocarbons-exploration-law-es.toon, Ley, es, pending, true
+  innovation-manufacturing-technologies-law-en, invest_pdfs/invest-el-salvador-innovation-manufacturing-technologies-law-en.pdf, invest_mds/invest-el-salvador-innovation-manufacturing-technologies-law-en.md, invest_toons/invest-el-salvador-innovation-manufacturing-technologies-law-en.toon, Ley, en, pending, true
+  innovation-manufacturing-technologies-law-es, invest_pdfs/invest-el-salvador-innovation-manufacturing-technologies-law-es.pdf, invest_mds/invest-el-salvador-innovation-manufacturing-technologies-law-es.md, invest_toons/invest-el-salvador-innovation-manufacturing-technologies-law-es.toon, Ley, es, processed, true
+  international-services-law-en, invest_pdfs/invest-el-salvador-international-services-law-en.pdf, invest_mds/invest-el-salvador-international-services-law-en.md, invest_toons/invest-el-salvador-international-services-law-en.toon, Ley, en, pending, true
+  international-services-law-es, invest_pdfs/invest-el-salvador-international-services-law-es.pdf, invest_mds/invest-el-salvador-international-services-law-es.md, invest_toons/invest-el-salvador-international-services-law-es.toon, Ley, es, processed, true
+  investment-law-en, invest_pdfs/invest-el-salvador-investment-law-en.pdf, invest_mds/invest-el-salvador-investment-law-en.md, invest_toons/invest-el-salvador-investment-law-en.toon, Ley, en, pending, true
+  investment-law-es, invest_pdfs/invest-el-salvador-investment-law-es.pdf, invest_mds/invest-el-salvador-investment-law-es.md, invest_toons/invest-el-salvador-investment-law-es.toon, Ley, es, processed, true
+  legal-stability-law-en, invest_pdfs/invest-el-salvador-legal-stability-law-en.pdf, invest_mds/invest-el-salvador-legal-stability-law-en.md, invest_toons/invest-el-salvador-legal-stability-law-en.toon, Ley, en, pending, true
+  legal-stability-law-es, invest_pdfs/invest-el-salvador-legal-stability-law-es.pdf, invest_mds/invest-el-salvador-legal-stability-law-es.md, invest_toons/invest-el-salvador-legal-stability-law-es.toon, Ley, es, pending, true
+  property-purchase-guide-en, invest_pdfs/invest-el-salvador-property-purchase-guide-en.pdf, invest_mds/invest-el-salvador-property-purchase-guide-en.md, invest_toons/invest-el-salvador-property-purchase-guide-en.toon, Guía, en, pending, true
+  property-purchase-guide-es, invest_pdfs/invest-el-salvador-property-purchase-guide-es.pdf, invest_mds/invest-el-salvador-property-purchase-guide-es.md, invest_toons/invest-el-salvador-property-purchase-guide-es.toon, Guía, es, pending, true
+  renewable-energy-incentives-law-en, invest_pdfs/invest-el-salvador-renewable-energy-incentives-law-en.pdf, invest_mds/invest-el-salvador-renewable-energy-incentives-law-en.md, invest_toons/invest-el-salvador-renewable-energy-incentives-law-en.toon, Ley, en, pending, true
+  renewable-energy-incentives-law-es, invest_pdfs/invest-el-salvador-renewable-energy-incentives-law-es.pdf, invest_mds/invest-el-salvador-renewable-energy-incentives-law-es.md, invest_toons/invest-el-salvador-renewable-energy-incentives-law-es.toon, Ley, es, pending, true
+  restaurant-setup-guide-es, invest_pdfs/invest-el-salvador-restaurant-setup-guide-es-2026.pdf, invest_mds/invest-el-salvador-restaurant-setup-guide-es-2026.md, invest_toons/invest-el-salvador-restaurant-setup-guide-es-2026.toon, Guía, es, pending, true
+  country-overview-es, invest_pdfs/invest-el-salvador-country-overview-es-2026-05.pdf, invest_mds/invest-el-salvador-country-overview-es-2026-05.md, invest_toons/invest-el-salvador-country-overview-es-2026-05.toon, Overview, es, pending, false
+  hiring-guide-en, invest_pdfs/invest-el-salvador-hiring-guide-en.pdf, invest_mds/invest-el-salvador-hiring-guide-en.md, invest_toons/invest-el-salvador-hiring-guide-en.toon, Guía, en, pending, true
+  hiring-guide-es, invest_pdfs/invest-el-salvador-hiring-guide-es.pdf, invest_mds/invest-el-salvador-hiring-guide-es.md, invest_toons/invest-el-salvador-hiring-guide-es.toon, Guía, es, pending, true
+  investor-guide-es, invest_pdfs/invest-el-salvador-investor-guide-es-2025.pdf, invest_mds/invest-el-salvador-investor-guide-es-2025.md, invest_toons/invest-el-salvador-investor-guide-es-2025.toon, Guía, es, pending, true
+  one-pager-auto-parts-en, invest_pdfs/invest-el-salvador-one-pager-auto-parts-en-2026.pdf, invest_mds/invest-el-salvador-one-pager-auto-parts-en-2026.md, invest_toons/invest-el-salvador-one-pager-auto-parts-en-2026.toon, One-Pager, en, pending, false
+  one-pager-auto-parts-es, invest_pdfs/invest-el-salvador-one-pager-auto-parts-es-2026.pdf, invest_mds/invest-el-salvador-one-pager-auto-parts-es-2026.md, invest_toons/invest-el-salvador-one-pager-auto-parts-es-2026.toon, One-Pager, es, pending, false
+  one-pager-food-beverage-es, invest_pdfs/invest-el-salvador-one-pager-food-beverage-es-2026.pdf, invest_mds/invest-el-salvador-one-pager-food-beverage-es-2026.md, invest_toons/invest-el-salvador-one-pager-food-beverage-es-2026.toon, One-Pager, es, pending, false
+  one-pager-manufacturing-en, invest_pdfs/invest-el-salvador-one-pager-manufacturing-en-2026.pdf, invest_mds/invest-el-salvador-one-pager-manufacturing-en-2026.md, invest_toons/invest-el-salvador-one-pager-manufacturing-en-2026.toon, One-Pager, en, pending, false
+  one-pager-manufacturing-es, invest_pdfs/invest-el-salvador-one-pager-manufacturing-es-2026.pdf, invest_mds/invest-el-salvador-one-pager-manufacturing-es-2026.md, invest_toons/invest-el-salvador-one-pager-manufacturing-es-2026.toon, One-Pager, es, pending, false
+  one-pager-textile-apparel-en, invest_pdfs/invest-el-salvador-one-pager-textile-apparel-en-2026.pdf, invest_mds/invest-el-salvador-one-pager-textile-apparel-en-2026.md, invest_toons/invest-el-salvador-one-pager-textile-apparel-en-2026.toon, One-Pager, en, pending, false
+  one-pager-textile-apparel-es, invest_pdfs/invest-el-salvador-one-pager-textile-apparel-es-2026.pdf, invest_mds/invest-el-salvador-one-pager-textile-apparel-es-2026.md, invest_toons/invest-el-salvador-one-pager-textile-apparel-es-2026.toon, One-Pager, es, pending, false
+  one-pager-why-el-salvador-en, invest_pdfs/invest-el-salvador-one-pager-why-el-salvador-en-2026.pdf, invest_mds/invest-el-salvador-one-pager-why-el-salvador-en-2026.md, invest_toons/invest-el-salvador-one-pager-why-el-salvador-en-2026.toon, One-Pager, en, pending, false
+  sector-guide-auto-parts-en, invest_pdfs/invest-el-salvador-sector-guide-auto-parts-en-2026.pdf, invest_mds/invest-el-salvador-sector-guide-auto-parts-en-2026.md, invest_toons/invest-el-salvador-sector-guide-auto-parts-en-2026.toon, Sectorial, en, pending, false
+  sector-guide-auto-parts-es, invest_pdfs/invest-el-salvador-sector-guide-auto-parts-es-2026.pdf, invest_mds/invest-el-salvador-sector-guide-auto-parts-es-2026.md, invest_toons/invest-el-salvador-sector-guide-auto-parts-es-2026.toon, Sectorial, es, pending, false
+  sector-guide-food-beverage-en, invest_pdfs/invest-el-salvador-sector-guide-food-beverage-en-2026.pdf, invest_mds/invest-el-salvador-sector-guide-food-beverage-en-2026.md, invest_toons/invest-el-salvador-sector-guide-food-beverage-en-2026.toon, Sectorial, en, pending, false
+  sector-guide-food-beverage-es, invest_pdfs/invest-el-salvador-sector-guide-food-beverage-es-2026.pdf, invest_mds/invest-el-salvador-sector-guide-food-beverage-es-2026.md, invest_toons/invest-el-salvador-sector-guide-food-beverage-es-2026.toon, Sectorial, es, pending, false
+  sector-guide-manufacturing-en, invest_pdfs/invest-el-salvador-sector-guide-manufacturing-en-2026.pdf, invest_mds/invest-el-salvador-sector-guide-manufacturing-en-2026.md, invest_toons/invest-el-salvador-sector-guide-manufacturing-en-2026.toon, Sectorial, en, pending, false
+  sector-guide-manufacturing-es, invest_pdfs/invest-el-salvador-sector-guide-manufacturing-es-2026.pdf, invest_mds/invest-el-salvador-sector-guide-manufacturing-es-2026.md, invest_toons/invest-el-salvador-sector-guide-manufacturing-es-2026.toon, Sectorial, es, pending, false
+  sector-guide-textile-apparel-en, invest_pdfs/invest-el-salvador-sector-guide-textile-apparel-en-2026.pdf, invest_mds/invest-el-salvador-sector-guide-textile-apparel-en-2026.md, invest_toons/invest-el-salvador-sector-guide-textile-apparel-en-2026.toon, Sectorial, en, pending, false
+  sector-guide-textile-apparel-es, invest_pdfs/invest-el-salvador-sector-guide-textile-apparel-es-2026.pdf, invest_mds/invest-el-salvador-sector-guide-textile-apparel-es-2026.md, invest_toons/invest-el-salvador-sector-guide-textile-apparel-es-2026.toon, Sectorial, es, pending, false
+  sector-guide-tourism-es, invest_pdfs/invest-el-salvador-sector-guide-tourism-es-2026.pdf, invest_mds/invest-el-salvador-sector-guide-tourism-es-2026.md, invest_toons/invest-el-salvador-sector-guide-tourism-es-2026.toon, Sectorial, es, pending, false
+  country-overview-en, invest_pdfs/invest-el-salvador-country-overview-en-2026-05.pdf, invest_mds/invest-el-salvador-country-overview-en-2026-05.md, invest_toons/invest-el-salvador-country-overview-en-2026-05.toon, Overview, en, pending, false
