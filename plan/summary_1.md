@@ -83,3 +83,27 @@ Every correction appended later in this file must contain:
 - Validation performed: `Manual review of plan/OPERATING_INSTRUCTIONS.md, plan/plan_1.md, plan/tasks_1.md, and plan/summary_1.md.`
 - Blocking issue: `None`
 - Next recommended task: `P1-T04`
+
+## P1-S04
+
+- Summary ID: `P1-S04`
+- Task ID: `P1-T04`
+- Date: `2026-06-16`
+- Claimed result: `Backfitted the Phase 0 task and summary files to the hardened verifier contract.`
+- Proof: `plan/tasks_0.md now includes Validation Command, Evidence, and Artifacts for every task; plan/summary_0.md now uses Claimed result, Proof, Repo state impact, Validation performed, Blocking issue, and valid next-task references; python scripts/verify_plan_state.py --phase 0 passed.`
+- Repo state impact: `Updated plan/tasks_0.md and plan/summary_0.md to the hardened schema.`
+- Validation performed: `python scripts/verify_plan_state.py --phase 0`
+- Blocking issue: `None`
+- Next recommended task: `P1-T06`
+
+## P1-S06
+
+- Summary ID: `P1-S06`
+- Task ID: `P1-T06`
+- Date: `2026-06-16`
+- Claimed result: `Reconciled the Phase 1 ledger so all completed hardening work is linked to summaries and both Phase 0 and Phase 1 now pass the verifier.`
+- Proof: `plan/tasks_1.md now marks P1-T01, P1-T02, P1-T03, P1-T04, and P1-T05 as completed with summary IDs; python scripts/verify_plan_state.py --phase 0 passed; python scripts/verify_plan_state.py --phase 1 passed.`
+- Repo state impact: `Updated plan/tasks_1.md and plan/summary_1.md to reflect the completed Phase 1 work.`
+- Validation performed: `python scripts/verify_plan_state.py --phase 0; python scripts/verify_plan_state.py --phase 1`
+- Blocking issue: `None`
+- Next recommended task: `None`

@@ -58,7 +58,7 @@
 
 ## P1-T04
 
-- [ ] Pending
+- [x] Completed
 - Task ID: `P1-T04`
 - Title: `Backfit Phase 0 to the hardened contract`
 - Purpose: Make the existing Phase 0 records pass the stricter verifier.
@@ -69,8 +69,8 @@
 - Validation Command: `python <verifier> --phase 0`
 - Evidence: `successful verifier result for phase 0`
 - Artifacts: `plan/tasks_0.md`, `plan/summary_0.md`
-- Status: `pending`
-- Summary ID on completion: ``
+- Status: `completed`
+- Summary ID on completion: `P1-S04`
 
 ## P1-T05
 
@@ -90,7 +90,7 @@
 
 ## P1-T06
 
-- [ ] Pending
+- [x] Completed
 - Task ID: `P1-T06`
 - Title: `Reconcile Phase 1 state`
 - Purpose: Close the phase with matching task, summary, and verification state.
@@ -101,5 +101,5 @@
 - Validation Command: `python <verifier> --phase 1`
 - Evidence: `successful verifier result for phase 1`
 - Artifacts: `plan/tasks_1.md`, `plan/summary_1.md`
-- Status: `pending`
-- Summary ID on completion: ``
+- Status: `completed`
+- Summary ID on completion: `P1-S06`
